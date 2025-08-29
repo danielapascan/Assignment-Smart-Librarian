@@ -2,7 +2,7 @@
 
 This is a command-line AI chatbot that recommends books based on user interests and provides full summaries using OpenAI GPT and ChromaDB.
 
-## ✅ Features Completed
+## Features Completed
 
 ### 1. Book Dataset
 
@@ -32,13 +32,13 @@ This is a command-line AI chatbot that recommends books based on user interests 
 * Integrated OpenAI's moderation API.
 * If input is flagged, the chatbot refuses to answer politely.
 
-## 🧪 Example Prompts
+## Example Prompts
 
 * I want a book about freedom and power
 * What is The Alchemist about?
 * Recommend a story with magic and friendship
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Python
 * OpenAI API (GPT-3.5-Turbo-1106 + Embeddings)
