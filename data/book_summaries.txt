@@ -1,0 +1,42 @@
+[
+  {
+    "title": "1984",
+    "summary": "A dystopian novel set in a totalitarian regime where surveillance and propaganda control society. Winston Smith, the protagonist, secretly opposes the oppressive regime in search of truth and freedom. This story explores themes such as dystopia, freedom, oppression, and control."
+  },
+  {
+    "title": "The Hobbit",
+    "summary": "Bilbo Baggins, a peaceful hobbit, is thrust into an adventure to help dwarves reclaim their mountain from a dragon. Along the way, he discovers courage and friendship. This story explores themes such as adventure, friendship, and personal growth."
+  },
+  {
+    "title": "Pride and Prejudice",
+    "summary": "Elizabeth Bennet navigates social expectations and personal pride as she develops a complex relationship with Mr. Darcy in 19th-century England. This story explores themes such as romance, class, prejudice, and self-discovery."
+  },
+  {
+    "title": "Dune",
+    "summary": "In a desert world filled with political intrigue and mysticism, Paul Atreides rises to power amid betrayal and prophecy. He must fulfill a destiny that will change the universe. This story explores themes such as politics, destiny, ecology, and power."
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "summary": "In a racially divided Southern town, young Scout Finch learns about justice, morality, and empathy through her father's defense of a Black man wrongly accused of a crime. This story explores themes such as justice, racism, childhood, and empathy."
+  },
+  {
+    "title": "The Alchemist",
+    "summary": "Santiago, a young shepherd, follows his dream of finding treasure in Egypt, discovering wisdom, love, and purpose along the way. This story explores themes such as destiny, dreams, self-discovery, and journey."
+  },
+  {
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "summary": "Harry discovers he’s a wizard and attends Hogwarts, where he makes friends, faces danger, and begins uncovering the truth about his past and a dark wizard. This story explores themes such as magic, friendship, courage, and identity."
+  },
+  {
+    "title": "Brave New World",
+    "summary": "In a highly controlled futuristic society, individuality and emotion are suppressed for the sake of stability. Bernard Marx begins to question the system. This story explores themes such as dystopia, technology, conformity, and freedom."
+  },
+  {
+    "title": "The Great Gatsby",
+    "summary": "Jay Gatsby throws lavish parties in hopes of reuniting with his lost love, Daisy, but the American Dream proves elusive and hollow. This story explores themes such as love, wealth, illusion, and tragedy."
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "summary": "Holden Caulfield recounts a few days in his life after being expelled from school, grappling with identity, alienation, and the loss of innocence. This story explores themes such as alienation, identity, adolescence, and loss."
+  }
+]
